@@ -1,0 +1,136 @@
+digraph {
+	graph [size="16.95,16.95"]
+	node [align=left fontname=monospace fontsize=10 height=0.2 ranksep=0.1 shape=box style=filled]
+	12896462608 [label="
+ (1, 9)" fillcolor=darkolivegreen1]
+	13376030464 [label=AddmmBackward0]
+	13376037472 -> 13376030464
+	12896562432 [label="fc.bias
+ (9)" fillcolor=lightblue]
+	12896562432 -> 13376037472
+	13376037472 [label=AccumulateGrad]
+	13376036656 -> 13376030464
+	13376036656 [label=ViewBackward0]
+	13388716432 -> 13376036656
+	13388716432 [label=MeanBackward1]
+	13388710768 -> 13388716432
+	13388710768 [label=MaxPool2DWithIndicesBackward0]
+	13388716288 -> 13388710768
+	13388716288 [label=ReluBackward0]
+	13388716192 -> 13388716288
+	13388716192 [label=NativeBatchNormBackward0]
+	13388716096 -> 13388716192
+	13388716096 [label=ConvolutionBackward0]
+	13388715904 -> 13388716096
+	13388715904 [label=MaxPool2DWithIndicesBackward0]
+	13388710384 -> 13388715904
+	13388710384 [label=ReluBackward0]
+	13388710288 -> 13388710384
+	13388710288 [label=NativeBatchNormBackward0]
+	13388710240 -> 13388710288
+	13388710240 [label=ConvolutionBackward0]
+	13388715232 -> 13388710240
+	13388715232 [label=MaxPool2DWithIndicesBackward0]
+	13388714512 -> 13388715232
+	13388714512 [label=ReluBackward0]
+	13388714032 -> 13388714512
+	13388714032 [label=NativeBatchNormBackward0]
+	13388713792 -> 13388714032
+	13388713792 [label=ConvolutionBackward0]
+	13388713024 -> 13388713792
+	13388713024 [label=MaxPool2DWithIndicesBackward0]
+	13388712304 -> 13388713024
+	13388712304 [label=ReluBackward0]
+	13388711680 -> 13388712304
+	13388711680 [label=NativeBatchNormBackward0]
+	13388709952 -> 13388711680
+	13388709952 [label=ConvolutionBackward0]
+	13388716528 -> 13388709952
+	12896564272 [label="conv1.weight
+ (16, 1, 5, 5)" fillcolor=lightblue]
+	12896564272 -> 13388716528
+	13388716528 [label=AccumulateGrad]
+	13388716576 -> 13388709952
+	12896564192 [label="conv1.bias
+ (16)" fillcolor=lightblue]
+	12896564192 -> 13388716576
+	13388716576 [label=AccumulateGrad]
+	13388710672 -> 13388711680
+	12896557792 [label="bn1.weight
+ (16)" fillcolor=lightblue]
+	12896557792 -> 13388710672
+	13388710672 [label=AccumulateGrad]
+	13388712544 -> 13388711680
+	12896557632 [label="bn1.bias
+ (16)" fillcolor=lightblue]
+	12896557632 -> 13388712544
+	13388712544 [label=AccumulateGrad]
+	13388712832 -> 13388713792
+	12896557312 [label="conv2.weight
+ (32, 16, 5, 5)" fillcolor=lightblue]
+	12896557312 -> 13388712832
+	13388712832 [label=AccumulateGrad]
+	13388713216 -> 13388713792
+	12896563792 [label="conv2.bias
+ (32)" fillcolor=lightblue]
+	12896563792 -> 13388713216
+	13388713216 [label=AccumulateGrad]
+	13388713600 -> 13388714032
+	12896563712 [label="bn2.weight
+ (32)" fillcolor=lightblue]
+	12896563712 -> 13388713600
+	13388713600 [label=AccumulateGrad]
+	13388714752 -> 13388714032
+	12896563472 [label="bn2.bias
+ (32)" fillcolor=lightblue]
+	12896563472 -> 13388714752
+	13388714752 [label=AccumulateGrad]
+	13388715136 -> 13388710240
+	12896556832 [label="conv3.weight
+ (64, 32, 3, 3)" fillcolor=lightblue]
+	12896556832 -> 13388715136
+	13388715136 [label=AccumulateGrad]
+	13388715520 -> 13388710240
+	12896563312 [label="conv3.bias
+ (64)" fillcolor=lightblue]
+	12896563312 -> 13388715520
+	13388715520 [label=AccumulateGrad]
+	13388710192 -> 13388710288
+	12896563232 [label="bn3.weight
+ (64)" fillcolor=lightblue]
+	12896563232 -> 13388710192
+	13388710192 [label=AccumulateGrad]
+	13388714224 -> 13388710288
+	12896556672 [label="bn3.bias
+ (64)" fillcolor=lightblue]
+	12896556672 -> 13388714224
+	13388714224 [label=AccumulateGrad]
+	13388715856 -> 13388716096
+	12896562912 [label="conv4.weight
+ (128, 64, 3, 3)" fillcolor=lightblue]
+	12896562912 -> 13388715856
+	13388715856 [label=AccumulateGrad]
+	13388715952 -> 13388716096
+	12896556352 [label="conv4.bias
+ (128)" fillcolor=lightblue]
+	12896556352 -> 13388715952
+	13388715952 [label=AccumulateGrad]
+	13388716048 -> 13388716192
+	12896562832 [label="bn4.weight
+ (128)" fillcolor=lightblue]
+	12896562832 -> 13388716048
+	13388716048 [label=AccumulateGrad]
+	13388716384 -> 13388716192
+	12896562752 [label="bn4.bias
+ (128)" fillcolor=lightblue]
+	12896562752 -> 13388716384
+	13388716384 [label=AccumulateGrad]
+	13375637584 -> 13376030464
+	13375637584 [label=TBackward0]
+	13388716336 -> 13375637584
+	12896562512 [label="fc.weight
+ (9, 128)" fillcolor=lightblue]
+	12896562512 -> 13388716336
+	13388716336 [label=AccumulateGrad]
+	13376030464 -> 12896462608
+}
